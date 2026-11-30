@@ -5,3 +5,26 @@
 # https://translate.discourse.org/
 
 sv:
+  theme_metadata:
+    settings:
+      blog_category:
+        description: "Ämnen får bloggformat om de tillhör någon av kategorierna i den här inställningen."
+      blog_tag:
+        description: "Ämnen får bloggformat om de har någon av taggarna i den här inställningen."
+      image_size:
+        description: "Ingen bild – döljer den utvalda bilden.<br>Full bredd – bilden sträcker sig över hela innehållsytan.<br>Centrerad – bilden behåller proportionerna och centreras i innehållsytan."
+        choices:
+          "no image": "Ingen bild"
+          "full width": "Full bredd"
+          "centered": "Centrerad"
+      image_position:
+        description: "Välj var den utvalda bilden visas i förhållande till rubriken. Endast alternativet Under rubriken visar en sammanfattning."
+        choices:
+          "above title": "Ovanför rubriken"
+          "below title": "Under rubriken"
+      dropcap_enabled:
+        description: "Visa en förstorad begynnelsebokstav i blogginlägg."
+      mobile_enabled:
+        description: "Aktivera bloggformat på mobila enheter."
+  blog_post_styling:
+    comments_heading: Kommentarer
